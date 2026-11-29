@@ -653,6 +653,16 @@
   "pos_zh": "名词",
   "pos_en": "noun",
   "gloss_en": "basket; goal (in basketball)" 
+},
+{
+  "id": "xb00067",
+  "simplified": "兆",
+  "traditional": "兆",
+  "pinyin": "zhào",
+  "pinyin_num": "zhao4",
+  "pos_zh": "数词 / 量词",
+  "pos_en": "numeral / classifier",
+  "gloss_en": "trillion (10^12); million (traditional/regional 10^6); mega (computing/telecom prefix, e.g., megabyte)",
 }
 
 
